@@ -2,15 +2,15 @@ This engine takes it's inspiration from **MonoGame** and contains features, simu
 
 
 ## GraphicsDevice
-The graphics device manager takes 1 constructor
+The graphics device manager class takes 1 constructor
 `GraphicsDevice(SharpWindow)`
 
 ## GraphicsDeviceManager
-The graphics device manager takes 1 constructor
+The graphics device manager class takes 1 constructor
 `GraphicsDeviceManager(SharpWindow)`
 
 ## ContentManager
-The content manager takes 1 constructor
+The content manager class takes 1 constructor
 `ContentManager(SharpWindow)`
 
 ## Effect
