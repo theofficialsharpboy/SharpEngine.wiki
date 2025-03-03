@@ -1,4 +1,4 @@
-This engine takes it's inspiration from **MonoGame** and contains features, simulator to monogame.
+This engine takes it's inspiration from **MonoGame** and contains features, simular to monogame.
 
 
 ## GraphicsDevice
