@@ -1,15 +1,5 @@
 This engine takes it's inspiration from **MonoGame** and contains features, simulator to monogame.
 
-## Copied features
-- GraphicsDevice
-- GraphicsDeviceManager
-- ContentManager
-- Effect
-- SpriteFont
-- Song
-- SoundEffect
-- SpriteBatch
-- InputStates (KeyboardState, GamePadState, MouseState, TouchState). 
 
 ## GraphicsDevice
 The graphics device manager takes 1 constructor
@@ -42,3 +32,9 @@ The spritebatch class takes 1 constructor
 
 ## InputStates
 The input states do not take constructor parameters.
+
+- ### Inputs
+  - Keyboard
+  - GamePad
+  - Mouse
+  - Touch
