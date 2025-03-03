@@ -24,7 +24,7 @@ The spritefont class takes 1 constructor
 ## Sound Effect & Song
 The sound effect, and song classes take 1 constructor
 - `SoundEffect(path)`
-- `Song(path`
+- `Song(path)`
 
 ## SpriteBatch
 The spritebatch class takes 1 constructor
