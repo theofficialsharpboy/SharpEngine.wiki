@@ -30,6 +30,10 @@ The sound effect, and song classes take 1 constructor
 The spritebatch class takes 1 constructor
 `SpriteBatch(GraphicsDevice)`
 
+## RenderTarget
+The rendertarget class takes 1 constructor and 2 parameters.
+`RenderTarget(width, height)`
+
 ## InputStates
 The input states do not take constructor parameters.
 
