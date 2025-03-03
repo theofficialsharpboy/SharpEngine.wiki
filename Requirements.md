@@ -1,0 +1,2 @@
+- .NET 9.0 or higher
+- SFML.NET (requires SFML native libraries) or SFML.NET nuget package.
